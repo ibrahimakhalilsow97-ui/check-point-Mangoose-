@@ -1,0 +1,19 @@
+
+{
+  "name": "checkpoint-mongoose",
+  "version": "1.0.0",
+  "description": "Checkpoint Node.js et Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.9.1",
+    "mongoose": "^9.13.1"
+  }
+}

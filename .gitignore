@@ -1,0 +1,5 @@
+# Ignorer les dépendances
+node_modules/
+
+# Protéger les variables secrètes
+.env
